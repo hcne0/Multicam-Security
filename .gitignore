@@ -1,0 +1,43 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model / large binary assets
+*.pt
+*.onnx
+*.weights
+*.bin
+
+# Build / packaging outputs
+build/
+dist/
+*.spec
+*.egg-info/
+*.egg
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# PyInstaller outputs
+*.exe
+*.dll
+*.manifest
